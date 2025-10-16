@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* this is css grid area */
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            margin: 0;
+            padding: 0;
+        } 
+        .contaner{
+            gap: 5px;
+            border: 2px solid black;
+           display: grid;
+           grid-template-areas: "nav nav nav"
+           "side artical artical"
+           "footer footer footer";
+        }
+        .item{
+            height: 55px;
+            text-align: center;
+            
+            align-items: center;
+        }
+        .item1{
+           
+            background-color: aqua;
+            grid-area: nav;
+        }
+        .item2{
+            background-color: rgb(119, 119, 231);
+            grid-area: side;
+            height: 80vh;
+        }
+          .item3{
+            grid-area: artical;
+            background-color: beige;
+             height: 80vh;
+        }
+          .item4{
+            background-color: rgb(230, 107, 107);
+            grid-area: footer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contaner">
+        <div class="item item1">Nav</div>
+        <div class="item item2">Side</div>
+        <div class="item item3">Artical</div>
+        <div class="item item4">Footer</div>
+       
+    </div>
+</body>
+
+</html>
